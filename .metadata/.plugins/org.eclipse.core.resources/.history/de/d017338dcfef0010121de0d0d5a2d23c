@@ -1,0 +1,19 @@
+package com.Collection;
+import java.util.SortedSet;
+import java.util.TreeSet;
+public class SortedSetDemo {
+	public static void main(String[] args) {
+		Student susmita=new Student(1, "susmita", 5.4f, 88.9f);
+		Student usha=new Student(2, "usha", 5.3f, 88.9f);
+		Student sanket=new Student(3, "sanket", 5.7f, 56.8f);
+		Student ajay=new Student(4, "ajay", 5.8f, 99.99f);
+		
+		SortedSet s=new TreeSet();
+		s.add(susmita);
+		s.add(usha);
+		s.add(sanket);
+		s.add(ajay);
+		System.out.println(s);
+	}
+}
+ 

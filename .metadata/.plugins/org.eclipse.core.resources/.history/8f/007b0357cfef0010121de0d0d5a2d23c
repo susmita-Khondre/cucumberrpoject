@@ -1,0 +1,40 @@
+package com.Collection;
+
+import java.util.Comparator;
+
+//this<Object=-ve
+//This>Object=+ve
+//this==Object=0
+public class Student implements Comparable<Student> {
+	int rollNumber;
+	String name;
+	float height;
+	float marks;
+
+	public Student(int rollNumber, String name, float height, float marks) {
+
+		this.rollNumber = rollNumber;
+		this.name = name;
+		this.height = height;
+		this.marks = marks;
+
+	}
+
+	@Override
+	public String toString() {
+		// TODO Auto-generated method stub
+		return "" + this.name + " = " + this.marks;
+	}
+
+	@Override
+	public int compareTo(Student s) {
+		if (this.marks < s.marks)
+			return -20;
+		else if (this.marks > s.marks)
+			return 20;
+		else
+			return 0;
+
+	}
+
+}

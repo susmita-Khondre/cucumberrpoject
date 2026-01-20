@@ -1,0 +1,20 @@
+package com.Collection;
+
+import java.util.Hashtable;
+
+public class HashTableDemo {
+
+	public static void main(String[] args) {
+		Hashtable ht=new Hashtable();
+		ht.put(10,"A");//10
+		ht.put(18,"B");//7
+		ht.put(23,"C");//2
+		ht.put(19,"D");//8
+		ht.put(1,"E");//1
+		
+	
+		
+	System.out.println(ht);
+		
+	}
+}

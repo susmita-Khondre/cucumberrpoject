@@ -1,0 +1,14 @@
+package com.Rose;
+
+public class Account {
+ 
+	
+	
+	
+static {
+	Account s=new Account();
+}
+
+	
+	
+}

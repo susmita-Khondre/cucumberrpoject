@@ -1,0 +1,30 @@
+package com.Collection;
+
+import java.util.ArrayList;
+
+import java.util.LinkedList;
+import java.util.Stack;
+import java.util.Vector;
+//push()=It is used to insert element on top
+//pop()=It removes and returns element from top
+//peek()=It returns element from top without removal
+//search()=It search element from top
+public class ArrayListDemo {
+public static void main(String[] args) {
+	
+	Stack s=new Stack();
+
+	s.add(1);
+	s.add(null);
+	s.add(3);//6
+	s.add("Hi");//5
+	s.add(5);//4
+	s.add(5);//3
+	s.add(7);//2
+	s.push(8);//1
+	
+System.out.println(s.search(9));
+
+
+}
+}

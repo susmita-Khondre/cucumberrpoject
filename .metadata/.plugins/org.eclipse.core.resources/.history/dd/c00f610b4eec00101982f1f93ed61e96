@@ -1,0 +1,21 @@
+package com.Collection;
+
+import java.util.ArrayList;
+
+import java.util.LinkedList;
+import java.util.Stack;
+import java.util.Vector;
+//push
+//pop
+//peak
+//search
+public class ArrayListDemo {
+public static void main(String[] args) {
+	
+	Stack s=new Stack();
+
+
+
+
+}
+}

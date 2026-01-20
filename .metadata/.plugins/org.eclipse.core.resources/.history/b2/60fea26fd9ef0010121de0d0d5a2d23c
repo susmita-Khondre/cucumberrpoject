@@ -1,0 +1,17 @@
+package com.camparator;
+
+import java.util.Comparator;
+
+public class ExternalComparator implements Comparator<Student> {
+
+	@Override
+	public int compare(Student s1, Student s2) {
+		if(s1.height<s2.height)
+		return -10;
+	else if(s1.height<s2.height)
+		return 10;
+		
+	else
+		return 0;
+
+}

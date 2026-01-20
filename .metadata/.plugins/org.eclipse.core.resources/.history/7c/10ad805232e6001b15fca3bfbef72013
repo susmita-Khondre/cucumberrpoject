@@ -1,0 +1,10 @@
+package InheritanceProgram;
+
+public class constructorA
+{
+	public constructorA()
+	{
+		System.out.println("show constructor A");
+	}
+
+}

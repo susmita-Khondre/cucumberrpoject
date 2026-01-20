@@ -1,0 +1,110 @@
+package com.base;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.remote.RemoteWebDriver;
+
+import com.exceptions.InvalidBrowserNameException;
+
+public class Keyword {
+
+	public static  RemoteWebDriver driver;
+
+
+	public static void openBrowser(String browserName) {
+
+		if (browserName.equalsIgnoreCase("Chrome")) {
+			 driver = new ChromeDriver();
+		} else if (browserName.equalsIgnoreCase("Edge")) {
+			driver = new EdgeDriver();
+
+		} else if (browserName.equalsIgnoreCase("Firefox")) {
+			driver = new FirefoxDriver();
+
+		} else {
+			throw new InvalidBrowserNameException(browserName);
+		}
+
+	}
+	public static void openUrl(String url) {
+		driver.get(url);
+
+	}
+	
+	public static void clickOnElement(String locatorType,String locator) {
+		
+		if(locatorType.equalsIgnoreCase("id")) {
+			driver.findElement(By.id(locator)).click();
+		}else if(locatorType.equalsIgnoreCase("name")) {
+			driver.findElement(By.name(locator)).click();
+		}else if(locatorType.equalsIgnoreCase("classname")) {
+			driver.findElement(By.className(locator)).click();
+		}else if(locatorType.equalsIgnoreCase("tagname")) {
+			driver.findElement(By.tagName(locator)).click();
+		}else if(locatorType.equalsIgnoreCase("linktext")) {
+			driver.findElement(By.linkText(locator)).click();
+		}else if(locatorType.equalsIgnoreCase("partiallinktext")) {
+			driver.findElement(By.partialLinkText(locator)).click();
+		}else if(locatorType.equalsIgnoreCase("xpath")) {
+			driver.findElement(By.xpath(locator)).click();
+		}else if(locatorType.equalsIgnoreCase("cssselector")) {
+			driver.findElement(By.cssSelector(locator)).click();
+		}
+
+	}
+	
+	public static void enterText(String locatorType,String locator,String text) {
+		if(locatorType.equalsIgnoreCase("id")) {
+			driver.findElement(By.id(locator)).sendKeys(text);
+		}else if(locatorType.equalsIgnoreCase("name")) {
+			driver.findElement(By.name(locator)).sendKeys(text);
+		}else if(locatorType.equalsIgnoreCase("classname")) {
+			driver.findElement(By.className(locator)).sendKeys(text);
+		}else if(locatorType.equalsIgnoreCase("tagname")) {
+			driver.findElement(By.tagName(locator)).sendKeys(text);
+		}else if(locatorType.equalsIgnoreCase("linktext")) {
+			driver.findElement(By.linkText(locator)).sendKeys(text);
+		}else if(locatorType.equalsIgnoreCase("partiallinktext")) {
+			driver.findElement(By.partialLinkText(locator)).sendKeys(text);
+		}else if(locatorType.equalsIgnoreCase("xpath")) {
+			driver.findElement(By.xpath(locator)).sendKeys(text);
+		}else if(locatorType.equalsIgnoreCase("cssselector")) {
+			driver.findElement(By.cssSelector(locator)).sendKeys(text);
+		}
+
+	}
+	
+	public static WebElement getElement(String locatorType,String locator ) {
+		 WebElement e=null;
+		
+		return e;
+		// TODO Auto-generated method stub
+
+	}
+	
+	
+	public static void closeWindow() {
+		driver.close();
+
+	}
+	public static void quiteAllWindow() {
+		driver.quit();
+
+	}
+	public static void clickOnElement(By Locator) {
+		driver.findElement(Locator).click();
+		
+	}
+	public static void enterText(By Locator, String cityName) {
+		driver.findElement(Locator).sendKeys(cityName);
+		
+		
+	}
+	
+	
+}
+	
+

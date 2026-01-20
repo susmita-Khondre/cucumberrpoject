@@ -1,0 +1,33 @@
+package WebPageScroll;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedCondition;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+
+
+public class scroll {
+	public static void main(String[] args) {
+		ChromeDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		
+		driver.get("http://makemytrip.com/");
+		
+		WebDriverWait wait=new WebDriverWait(driver, Duration.ofMillis(10) );
+		driver.get("http://makemytrip.com/");
+		
+		wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector("span[class='commonModal__close']")));
+		
+		driver.executeScript("document.querySelector(\"span[class='commonModal__close']\").click()");
+		
+		driver.findElement(By.cssSelector("label[for='fromCity']")).click();
+		Thread.sleep(4000);
+		driver.executeScript("document.querySelector(\"input[class='react-autosuggest__input react-autosuggest__input--open']\").Value=\"Pune\"");
+		
+	}
+
+}

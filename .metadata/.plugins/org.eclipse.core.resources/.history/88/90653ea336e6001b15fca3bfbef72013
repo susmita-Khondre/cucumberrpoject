@@ -1,0 +1,24 @@
+package InheritanceProgram;
+
+public class constructorTest
+{
+	public static void main(String args[])
+	{
+		//constructorA a=new constructorA();//Show parametrized constructor class A=10
+		//constructorB b=new constructorB();//show constructor A show constructor B
+		
+		//constructorA a1=new constructorB();//show constructor A show constructor B
+		constructorB b1=(B1)new constructorA();
+	    
+			
+			
+	
+}
+	
+}
+
+
+//output Show parametrized constructor class A=10
+//show constructor A
+//Show parametrized constructor class B=Java
+//show constructor B

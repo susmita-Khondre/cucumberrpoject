@@ -1,0 +1,25 @@
+package com.TestNG;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.remote.RemoteWebDriver;
+import org.testng.annotations.Test;
+
+import com.oracle.truffle.api.instrumentation.GenerateWrapper.Ignore;
+
+public class Sample {
+	@Ignore
+
+	// @Test(enabled = false)
+	@Test(priority = 2)
+	public void M1() {
+
+		System.out.println("I am Method M1");
+	}
+
+	@Test(priority = 1)
+	public void M2() {
+		System.out.println("I am Method M2");
+
+	}
+
+}

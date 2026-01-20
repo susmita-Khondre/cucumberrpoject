@@ -1,0 +1,21 @@
+package InheritanceProgram;
+
+public class constructorTest
+{
+	public static void main(String args[])
+	{
+		methodB b=new methodB();
+		
+	    		
+}
+	
+}
+
+//constructorB b=new constructorB();
+//constructorA a1=new constructorB();
+
+//show constructor A
+//Show parametrized constructor class A=10
+//show constructor B
+//Show parametrized constructor class B=Java
+

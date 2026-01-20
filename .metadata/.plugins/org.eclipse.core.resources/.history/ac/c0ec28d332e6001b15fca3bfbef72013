@@ -1,0 +1,9 @@
+package InheritanceProgram;
+
+public class A {
+
+	public void show()
+	{
+		System.out.println("Show class A");
+	}
+}

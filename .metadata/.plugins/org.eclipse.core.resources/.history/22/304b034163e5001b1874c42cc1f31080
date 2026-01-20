@@ -1,0 +1,15 @@
+package InheritanceProgram;
+
+public class constructorTest
+{
+	public static void main(String args[])
+	{
+		//constructorA a=new constructorA();//show constructor A
+		constructorB b=new constructorB();
+	    //A a1=new B();
+	    
+				
+			
+	
+}
+}

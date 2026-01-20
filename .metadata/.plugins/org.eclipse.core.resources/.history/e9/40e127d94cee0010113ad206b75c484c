@@ -1,0 +1,15 @@
+package com.Collection;
+
+public class Student {
+int rollNumber;
+String name;
+Float height;
+Float marks;
+public Student(int rollNumber, String name, Float height, Float marks) {
+	this.rollNumber = rollNumber;
+	this.name = name;
+	this.height = height;
+	this.marks = marks;
+}
+
+}

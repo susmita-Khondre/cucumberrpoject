@@ -1,0 +1,27 @@
+package com.sortedSetDemo;
+
+public class Student implements Comparable {
+	int rollNumber;
+	String Name;
+	float Marks;
+	float height;
+	
+	
+	public Student(int rollNumber, String name, float marks, float height) {
+		
+		this.rollNumber = rollNumber;
+		Name = name;
+		Marks = marks;
+		this.height = height;
+		
+	}
+
+
+	@Override
+	public int compareTo(Object o) {
+		
+		return 0;
+	}
+	
+	
+}

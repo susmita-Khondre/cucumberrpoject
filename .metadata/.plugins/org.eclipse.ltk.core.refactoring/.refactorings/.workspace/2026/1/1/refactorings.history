@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;GoibiboFramwork&apos; to &apos;GoibiboProject&apos;&#x0D;&#x0A;- Original element: &apos;GoibiboFramwork&apos;&#x0D;&#x0A;- Renamed element: &apos;GoibiboFramwork&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;GoibiboFramwork&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=GoibiboFramwork" name="GoibiboProject" references="true" stamp="1767460263538" version="1.0"/>
+</session>

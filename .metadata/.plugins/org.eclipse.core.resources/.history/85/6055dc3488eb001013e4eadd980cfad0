@@ -1,0 +1,28 @@
+package com.Collection;
+
+import java.util.ArrayList;
+import java.util.LinkedList;
+
+public class ArrayListDemo {
+public static void main(String[] args) {
+	LinkedList al=new LinkedList();
+	al.add(20);
+	al.add(21);
+	al.add("Hello");
+	al.add(23);
+	al.add(null);
+	al.add(25);
+	al.add(206);
+	al.add(26);
+	al.add(null);
+	al.add(21);
+	al.add(202);
+	
+	System.out.println(al.get(3));
+
+	//
+	al.remove(3);
+	System.out.println(al.get(3));
+	
+}
+}

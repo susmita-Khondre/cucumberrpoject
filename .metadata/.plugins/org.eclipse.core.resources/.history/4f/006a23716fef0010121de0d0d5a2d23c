@@ -1,0 +1,26 @@
+package com.utils;
+
+import java.time.Duration;
+
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import com.base.Keyword;
+
+public class Wait {
+	public static WebDriverWait wait;
+	
+	static{
+	 wait=new WebDriverWait(Keyword.driver,Duration.ofSeconds(60));
+	 
+	 wait.pollingEvery(Duration.ofMillis(500));
+	 wait.withMessage("Element is not present");
+	 
+	}
+	
+	public static void elementToBeClickable() {
+		
+
+	}
+	
+	
+}

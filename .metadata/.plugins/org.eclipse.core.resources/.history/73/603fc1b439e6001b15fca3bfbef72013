@@ -1,0 +1,15 @@
+package InheritanceProgram;
+
+public class methodB 
+	{
+	public void viewbalance()
+	{
+		System.out.println("Show ministatemnet class A");
+	}
+
+	public void transferMoney()
+	{
+		System.out.println("Show pinNmuber class A");
+	}
+	}
+

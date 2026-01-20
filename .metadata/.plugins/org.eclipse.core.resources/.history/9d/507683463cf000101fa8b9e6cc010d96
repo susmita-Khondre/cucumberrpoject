@@ -1,0 +1,8 @@
+package com.sortedSetDemo;
+
+public class SortDemo {
+
+	public static void main(String[] args) {
+		Student usha=new Student(1,"Usha",77.8f,5.2f);
+	}
+}

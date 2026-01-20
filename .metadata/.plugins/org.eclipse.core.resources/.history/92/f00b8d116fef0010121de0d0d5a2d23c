@@ -1,0 +1,17 @@
+package com.utils;
+
+import java.time.Duration;
+
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import com.base.Keyword;
+
+public class Wait {
+	public static WebDriverWait wait;
+	
+	static{
+	 wait=new WebDriverWait(Keyword.driver,Duration.ofSeconds(60));
+	}
+	
+	
+}

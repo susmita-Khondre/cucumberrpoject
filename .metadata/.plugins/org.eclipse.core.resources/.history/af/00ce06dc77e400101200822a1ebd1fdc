@@ -1,0 +1,27 @@
+package com.Rose;
+
+public class Account {
+  
+	private String accountholdername;
+	private int balance;
+	
+	public int getBalance() {
+		System.out.println("your balance is:"+balance);
+		return balance;
+	}
+
+	public void setBalance(int balance) {
+		this.balance=balance;
+		if(balance<5000) {
+			System.err.println("insufficient balance.balance must be more than 5000 to open new open");
+		}else {
+			System.out.println("you are eligible to open new account");
+		}
+		
+	}
+
+	private int accountNum;
+	
+	
+	
+}

@@ -1,0 +1,10 @@
+package com.Rose;
+
+public class Account {
+  
+	private Account() {
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+}

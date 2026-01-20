@@ -1,0 +1,32 @@
+package com.WindowHandleDemo;
+
+import java.util.Set;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class WindowHandleDemo {
+	public static void main(String[] args) {
+
+		WebDriver driver = new ChromeDriver();
+
+		driver.get(
+				"file:///C:/Users/PRAVIN/Downloads/Multiple%20Window%20Handling/Multiple%20Window%20Handling/HandlingMultipleWindows.html");
+
+		driver.findElement(By.xpath("//button[@onclick=\"myFunction()\"]")).click();
+
+		System.out.println(driver.getWindowHandle());// gives
+
+		Set<String> allwindows = driver.getWindowHandles();
+		for (String window : allwindows) {
+			driver.switchTo().window(window);
+			if (driver.getCurrentUrl().contains("Second")) {
+				driver.findElement(By.xpath("//button[contains(text(),'Click Me')]")).click();
+				driver.findElement(By.xpath("//p[contains(text(),'You are in Second window')]")).getText();
+			}
+
+		}
+
+	}
+}

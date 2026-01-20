@@ -1,0 +1,17 @@
+package com.compratorDemo;
+
+public class Student {
+	int rollNumber;
+	String name;
+	float marks;
+	float height;
+
+	public Student(int rollNumber, String name, float marks, float height) {
+
+		this.rollNumber = rollNumber;
+		this.name = name;
+		this.marks = marks;
+		this.height = height;
+
+	}
+}

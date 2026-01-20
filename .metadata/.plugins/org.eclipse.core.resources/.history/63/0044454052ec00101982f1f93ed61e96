@@ -1,0 +1,24 @@
+package com.Collection;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.LinkedList;
+import java.util.Stack;
+import java.util.Vector;
+//push()=It is used to insert element on top
+//pop()=It removes and returns element from top
+//peek()=It returns element from top without removal
+//search()=It search element from top
+public class ArrayListDemo {
+public static void main(String[] args) {
+	
+	HashSet hs=new HashSet();
+
+	
+	
+
+System.out.println(hs);
+
+
+}
+}

@@ -1,0 +1,24 @@
+package com.camparator;
+
+public class Student {
+	int rollNumber;
+	public String name;
+	public float height;
+	public float marks;
+
+	public Student(int rollNumber, String name, float height, float marks) {
+
+		this.rollNumber = rollNumber;
+		this.name = name;
+		this.height = height;
+		this.marks = marks;
+
+	}
+
+	@Override
+	public String toString() {
+		// TODO Auto-generated method stub
+		return "" + this.name + " = " + this.marks;
+	}
+
+}

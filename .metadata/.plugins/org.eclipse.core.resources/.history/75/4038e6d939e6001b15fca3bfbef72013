@@ -1,0 +1,15 @@
+package InheritanceProgram;
+
+public class methodB extends class methodA
+	{
+	public void viewbalance()
+	{
+		System.out.println("Show ministatemnet class B");
+	}
+
+	public void transferMoney()
+	{
+		System.out.println("Show pinNmuber class B");
+	}
+	}
+

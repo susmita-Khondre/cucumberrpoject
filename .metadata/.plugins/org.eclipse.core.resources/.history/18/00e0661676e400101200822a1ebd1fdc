@@ -1,0 +1,13 @@
+package com.Rose;
+
+public class User {
+	public static void main(String[] args) {
+		
+	
+Account s1=new Account();
+s1.setBalance(2000);
+s1.getBalance();
+
+
+	}
+}

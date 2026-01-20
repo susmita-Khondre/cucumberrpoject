@@ -1,0 +1,18 @@
+package com.Rose;
+
+public class User {
+
+	public static void main(String[] args) {
+
+		Account Ajay = = Account.createObject();
+		
+		Account Pallavi =Account.createObject();
+		
+		if (Ajay.equals(Pallavi)) {
+			System.out.println("Same");
+		} else {
+			System.out.println("diff");
+		}
+
+	}
+}

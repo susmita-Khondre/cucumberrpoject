@@ -1,0 +1,17 @@
+package InheritanceProgram;
+
+public class constructorTest
+{
+	public static void main(String args[])
+	{
+		//constructorA a=new constructorA();//show constructor A
+		//constructorB b=new constructorB();//show constructor A show constructor B
+		
+		constructorA a1=new constructorB();//show constructor A show constructor B
+		//constructorB b1=(B1)new constructorA();
+	    
+			
+			
+	
+}
+}

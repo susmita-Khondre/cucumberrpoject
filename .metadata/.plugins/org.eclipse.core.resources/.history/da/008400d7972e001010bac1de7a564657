@@ -1,0 +1,19 @@
+package com.WindowHandleDemo;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class WindowHandleDemo {
+	public static void main(String[] args) {
+		
+	 WebDriver driver=new ChromeDriver();
+
+		driver.get("file:///C:/Users/PRAVIN/Downloads/Multiple%20Window%20Handling/Multiple%20Window%20Handling/HandlingMultipleWindows.html");
+		
+		driver.findElement(By.xpath("//button[@onclick=\"myFunction()\"]")).click();
+		
+		System.out.println(driver.getWindowHandle());
+	}
+	}
+

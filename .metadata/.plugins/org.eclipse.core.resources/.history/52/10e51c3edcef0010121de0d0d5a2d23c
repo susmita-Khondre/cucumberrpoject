@@ -1,0 +1,25 @@
+package com.camparator;
+
+import java.util.SortedSet;
+import java.util.TreeSet;
+
+import com.Collection.Student;
+
+public class SortedSetDemo {
+
+	public static void main(String[] args) {
+		
+		Student susmita=new Student(1, "susmita", 5.4f, 1.0f);
+		Student usha=new Student(2, "usha", 5.3f, 1.1f);
+		Student sanket=new Student(3, "sanket", 5.5f,1.7f);
+		Student ajay=new Student(4, "ajay", 5.8f, 1.5f);
+		
+		SortedSet st=new TreeSet();
+		st.add(sanket);
+		st.add(ajay);
+		st.add(usha);
+		st.add(susmita);
+		System.out.println(st);
+		
+	}
+}

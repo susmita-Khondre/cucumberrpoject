@@ -1,0 +1,15 @@
+package InheritanceProgram;
+
+public class methodB 
+	{
+	public void ministatment()
+	{
+		System.out.println("Show ministatemnet class A");
+	}
+
+	public void pinNmuber()
+	{
+		System.out.println("Show pinNmuber class A");
+	}
+	}
+}

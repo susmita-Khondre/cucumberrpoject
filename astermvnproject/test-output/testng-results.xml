@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-01T10:23:34 IST" name="Default suite" finished-at="2025-06-01T10:23:34 IST" duration-ms="102">
+    <groups>
+    </groups>
+    <test started-at="2025-06-01T10:23:34 IST" name="Default test" finished-at="2025-06-01T10:23:34 IST" duration-ms="102">
+      <class name="com.Mavendemo.Sample">
+        <test-method signature="myFirstTestCase()[pri:0, instance:com.Mavendemo.Sample@1623b78d]" started-at="2025-06-01T10:23:34 IST" name="myFirstTestCase" finished-at="2025-06-01T10:23:34 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myFirstTestCase -->
+      </class> <!-- com.Mavendemo.Sample -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
